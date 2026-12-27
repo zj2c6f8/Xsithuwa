@@ -1,4 +1,3 @@
-telegram_bot.py 
 
 import os
 import asyncio
