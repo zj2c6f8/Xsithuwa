@@ -25,7 +25,7 @@ logging.basicConfig(
     format="%(asctime)s - %(name)s - %(levelname)s - %(message)s",
     level=logging.INFO
 )
-logger = logging.getLogger(name)
+logger = logging.getLogger(_name_)
 
 # Initialize WhatsApp Ban Bot
 wa_bot = WhatsAppBanBot(token=META_TOKEN, waba_id=WABA_ID)
