@@ -126,7 +126,7 @@ async def unban(update: Update, context: ContextTypes.DEFAULT_TYPE):
         for method, res in result["results"].items():
             err = res.get("error", "unknown")[:100]
             msg += f"❌ {method}: {err}\n"
-await status_msg.edit_text(msg, parse_mode="Markdown")
+   await status_msg.edit_text(msg, parse_mode="Markdown")
 
 # ─── /status ─────────────────────────────────────────────────────
 
