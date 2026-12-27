@@ -151,7 +151,7 @@ async def status(update: Update, context: ContextTypes.DEFAULT_TYPE):
             f"👤 Name: {result['verified_name']}\n"
             f"📊 Status: {result['status']}\n"
             f"⭐ Quality: {result['quality_rating']}\n"
-            f"🚫 Disabled: {result['...is_disabled]}\n"
+            f"🚫 Disabled: {result['...is_disabled']}\n"
             f"🔒 Ban Reason: {result['ban_reason']}\n"
             f"✅ Verified: {result['verified']}"
         )
