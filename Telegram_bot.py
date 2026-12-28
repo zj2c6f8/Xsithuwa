@@ -313,5 +313,5 @@ def main():
 
     app.run_polling(allowed_updates=Update.ALL_TYPES)
 
-if name == "main":
+if name == "__main__":
     main()        
