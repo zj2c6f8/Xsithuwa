@@ -12,7 +12,7 @@ class WhatsAppBanBot:
 
     GRAPH_URL = "https://graph.facebook.com/v21.0"
 
-    def init(self, token: str, waba_id: str):
+    def _init_(self, token: str, waba_id: str):
         """
         token  : Meta System User access token (needs whatsapp_business_maintenance permission)
         waba_id: WhatsApp Business Account ID (phone_number_id or waba_id)
